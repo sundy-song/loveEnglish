@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ImagePlus } from "lucide-react";
+import { BREAKFAST_BOWL_IMAGE_SRC } from "@/data/breakfast-image";
 import { BUILTIN_BREAKFAST_ID } from "@/lib/lessons";
 
 export function HomeHero() {
@@ -11,11 +12,12 @@ export function HomeHero() {
       <section className="relative overflow-hidden rounded-[1.6rem] bg-[var(--ink)] shadow-[0_30px_80px_rgba(20,28,22,0.28)] sm:rounded-[2rem]">
         <div className="relative min-h-[78vh] sm:min-h-[72vh]">
           <Image
-            src="/demo/breakfast-bowl.jpg"
+            src={BREAKFAST_BOWL_IMAGE_SRC}
             alt="Breakfast bowl lifestyle photo"
             fill
             priority
             sizes="100vw"
+            unoptimized
             className="object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/35 to-black/25" />
