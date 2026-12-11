@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #f3f5f0;
+  --paper-deep: #e8ece3;
+  --ink: #1c241c;
+  --ink-soft: #2a352a;
+  --muted: #5f6b5f;
+  --line: rgba(28, 36, 28, 0.12);
+  --line-strong: rgba(28, 36, 28, 0.22);
+  --mist: rgba(28, 36, 28, 0.05);
+  --accent: #8f3d45;
+  --accent-soft: rgba(143, 61, 69, 0.12);
+  --accent-soft-2: rgba(143, 61, 69, 0.2);
+  --sage: #6f8a72;
+  --sage-soft: rgba(111, 138, 114, 0.18);
+  --background: var(--paper);
+  --foreground: var(--ink);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-body);
+  --font-display: var(--font-display);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body), system-ui, sans-serif;
+}
+
+.atmosphere {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  background:
+    radial-gradient(ellipse 80% 55% at 12% -10%, rgba(143, 61, 69, 0.14), transparent 55%),
+    radial-gradient(ellipse 70% 50% at 95% 8%, rgba(111, 138, 114, 0.22), transparent 50%),
+    radial-gradient(ellipse 60% 45% at 50% 100%, rgba(90, 110, 88, 0.12), transparent 55%),
+    linear-gradient(165deg, #eef2ea 0%, #f5f6f1 42%, #e7ebe3 100%);
+}
+
+.atmosphere::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.35;
+  background-image:
+    linear-gradient(rgba(28, 36, 28, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(28, 36, 28, 0.03) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(circle at 50% 30%, black 20%, transparent 75%);
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.7s ease-out both;
+}
+
+.animate-fade-up-delay {
+  animation: fade-up 0.7s ease-out 0.12s both;
+}
+
+.animate-fade-up-delay-2 {
+  animation: fade-up 0.7s ease-out 0.22s both;
+}
+
+.animate-fade-up-delay-3 {
+  animation: fade-up 0.8s ease-out 0.32s both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up,
+  .animate-fade-up-delay,
+  .animate-fade-up-delay-2,
+  .animate-fade-up-delay-3 {
+    animation: none;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@supports (padding: env(safe-area-inset-bottom)) {
+  body {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
+
+/* Reliable show/hide — do not depend solely on Tailwind lg:block generation */
+@media (max-width: 1023.98px) {
+  .desktop-only {
+    display: none !important;
+  }
+}
+
+@media (min-width: 1024px) {
+  .mobile-only {
+    display: none !important;
+  }
+}
