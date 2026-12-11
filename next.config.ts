@@ -6,8 +6,10 @@ const nextConfig: NextConfig = {
     agentUpgrade: "security",
   },
   allowedDevOrigins: ["127.0.0.1", "localhost"],
-  cacheComponents: true,
-  partialPrefetching: true,
+  // Cache Components / PPR are not fully supported on Cloudflare Workers yet.
+  // Keep the app deployable; restore when OpenNext Cloudflare support lands.
+  // cacheComponents: true,
+  // partialPrefetching: true,
   turbopack: {
     rules: {
       "*.css": {
@@ -19,3 +21,5 @@ const nextConfig: NextConfig = {
 };
 
 export default nextConfig;
+
+import('@opennextjs/cloudflare').then(m => m.initOpenNextCloudflareForDev());
