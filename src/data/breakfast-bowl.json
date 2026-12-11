@@ -1,0 +1,221 @@
+{
+  "id": "breakfast-bowl-demo",
+  "brand": "loveEnglish",
+  "title": {
+    "en": "Build your bowl",
+    "zh": "搭一碗早餐"
+  },
+  "subtitle": {
+    "en": "Tap anything in the photo to learn it.",
+    "zh": "点照片里的东西，学地道表达。"
+  },
+  "image": {
+    "src": "/demo/breakfast-bowl.jpg",
+    "alt": {
+      "en": "A hand holding a yogurt breakfast bowl with figs, banana, cereal and chocolate",
+      "zh": "手捧一碗酸奶早餐，上面有无花果、香蕉、谷物和巧克力酱"
+    },
+    "aspectRatio": "4 / 5"
+  },
+  "scene": {
+    "en": "A colourful yogurt bowl: creamy base, fresh fruit, cereal, seeds, and a generous spoonful of chocolate. It looks indulgent but everyday — the kind of quick breakfast you can throw together at home.",
+    "zh": "一碗色彩丰富的酸奶碗：细腻的底，铺上新鲜水果、谷物、籽类，再加一大勺巧克力酱。看起来有点小奢侈，却很日常——赶时间在家也能很快搭出来。"
+  },
+  "hotspots": [
+    {
+      "id": "fig",
+      "target": { "x": 24, "y": 36 },
+      "label": { "x": 8, "y": 18 },
+      "word": "fig",
+      "ipa": "/fɪɡ/",
+      "chinese": "无花果",
+      "shortLabel": { "en": "fig", "zh": "无花果" },
+      "phrase": {
+        "en": "fresh figs",
+        "zh": "新鲜无花果"
+      },
+      "example": {
+        "en": "I put a few fresh figs on the left side of the bowl.",
+        "zh": "我在碗的左边放了几片新鲜无花果。"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "banana",
+      "target": { "x": 74, "y": 42 },
+      "label": { "x": 90, "y": 28 },
+      "word": "banana",
+      "ipa": "/bəˈnɑːnə/",
+      "chinese": "香蕉",
+      "shortLabel": { "en": "banana", "zh": "香蕉" },
+      "phrase": {
+        "en": "sliced banana",
+        "zh": "香蕉片"
+      },
+      "example": {
+        "en": "Sliced banana runs down the right side for a soft, sweet bite.",
+        "zh": "右边铺着香蕉片，咬一口软软的、带着甜味。"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "chia",
+      "target": { "x": 78, "y": 34 },
+      "label": { "x": 92, "y": 12 },
+      "word": "chia seeds",
+      "ipa": "/ˈtʃiːə siːdz/",
+      "chinese": "奇亚籽",
+      "shortLabel": { "en": "chia", "zh": "奇亚籽" },
+      "phrase": {
+        "en": "a sprinkle of chia seeds",
+        "zh": "撒一点奇亚籽"
+      },
+      "example": {
+        "en": "A sprinkle of chia seeds sits on the banana for extra texture.",
+        "zh": "香蕉上撒了点奇亚籽，多一层口感。"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "chocolate",
+      "target": { "x": 40, "y": 48 },
+      "label": { "x": 6, "y": 48 },
+      "word": "chocolate spread",
+      "ipa": "/ˈtʃɒklət spreɪd/",
+      "chinese": "巧克力酱",
+      "shortLabel": { "en": "chocolate", "zh": "巧克力酱" },
+      "phrase": {
+        "en": "a drizzle of chocolate",
+        "zh": "淋上的巧克力酱"
+      },
+      "example": {
+        "en": "I go easy on the chocolate, but today I added a generous spoonful.",
+        "zh": "平时巧克力我会少放一点，但今天大方地加了一大勺。"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "cereal",
+      "target": { "x": 36, "y": 68 },
+      "label": { "x": 10, "y": 82 },
+      "word": "cereal",
+      "ipa": "/ˈsɪəriəl/",
+      "chinese": "谷物片",
+      "shortLabel": { "en": "cereal", "zh": "谷物片" },
+      "phrase": {
+        "en": "crunchy cereal",
+        "zh": "香脆谷物"
+      },
+      "example": {
+        "en": "Crunchy cereal at the bottom adds texture to every spoonful.",
+        "zh": "底部的香脆谷物让每一勺都更有层次。"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "sesame",
+      "target": { "x": 58, "y": 40 },
+      "label": { "x": 58, "y": 10 },
+      "word": "sesame cracker",
+      "ipa": "/ˈsesəmi ˈkrækər/",
+      "chinese": "芝麻脆片",
+      "shortLabel": { "en": "cracker", "zh": "芝麻脆片" },
+      "phrase": {
+        "en": "sesame crackers",
+        "zh": "芝麻脆片"
+      },
+      "example": {
+        "en": "Two sesame crackers stand in the middle for a toasty bite.",
+        "zh": "中间立着两片芝麻脆片，咬起来有点烤香。"
+      },
+      "confidence": "medium",
+      "note": {
+        "en": "Looks like thin sesame crackers — could also be rice crackers.",
+        "zh": "看起来像薄芝麻脆片，也可能是米饼类。"
+      }
+    },
+    {
+      "id": "yogurt",
+      "target": { "x": 52, "y": 58 },
+      "label": { "x": 28, "y": 90 },
+      "word": "yogurt",
+      "ipa": "/ˈjɒɡət/",
+      "chinese": "酸奶",
+      "shortLabel": { "en": "yogurt", "zh": "酸奶底" },
+      "phrase": {
+        "en": "a creamy base",
+        "zh": "细腻顺滑的底"
+      },
+      "example": {
+        "en": "Everything sits on a creamy base — most likely Greek-style yogurt.",
+        "zh": "所有配料都铺在细腻的底上——多半是希腊式酸奶。"
+      },
+      "confidence": "medium",
+      "note": {
+        "en": "White base is likely yogurt; could also be thick cottage cheese.",
+        "zh": "白色底料很可能是酸奶，也不排除是厚质奶酪。"
+      }
+    },
+    {
+      "id": "spoon",
+      "target": { "x": 68, "y": 74 },
+      "label": { "x": 90, "y": 86 },
+      "word": "spoon",
+      "ipa": "/spuːn/",
+      "chinese": "勺子",
+      "shortLabel": { "en": "spoon", "zh": "勺子" },
+      "phrase": {
+        "en": "grab a spoon",
+        "zh": "拿起勺子"
+      },
+      "example": {
+        "en": "Grab a spoon and dig into the creamy middle.",
+        "zh": "拿起勺子，从中间细腻的部分挖一口。"
+      },
+      "confidence": "high"
+    }
+  ],
+  "vocabulary": [
+    { "en": "yogurt bowl", "zh": "酸奶碗" },
+    { "en": "fresh figs", "zh": "新鲜无花果" },
+    { "en": "sliced banana", "zh": "香蕉片" },
+    { "en": "chia seeds", "zh": "奇亚籽" },
+    { "en": "crunchy cereal", "zh": "香脆谷物" },
+    { "en": "a drizzle of chocolate", "zh": "淋上的巧克力酱" },
+    { "en": "toppings", "zh": "顶料；配料" },
+    { "en": "a creamy base", "zh": "细腻顺滑的底" }
+  ],
+  "phrases": [
+    { "en": "load up on fruit", "zh": "多放些水果" },
+    { "en": "top it with…", "zh": "在上面加上……" },
+    { "en": "add a bit of crunch", "zh": "增加一点酥脆口感" },
+    { "en": "go easy on the chocolate", "zh": "巧克力少放一点" },
+    { "en": "a satisfying mix of textures", "zh": "令人满足的多重口感" },
+    { "en": "throw together a quick breakfast", "zh": "很快搭出一份早餐" },
+    { "en": "keep me going", "zh": "让我保持精力" },
+    { "en": "a guilt-free treat", "zh": "没什么负担的小奖励" }
+  ],
+  "patterns": [
+    {
+      "en": "I like something light but filling in the morning.",
+      "zh": "我喜欢早上吃点清淡但有饱腹感的东西。"
+    },
+    {
+      "en": "The creamy yogurt works really well with the crunchy toppings.",
+      "zh": "顺滑的酸奶和酥脆的顶料搭配得很好。"
+    },
+    {
+      "en": "I usually throw this together when I'm short on time.",
+      "zh": "时间紧的时候，我通常很快就搭一碗。"
+    }
+  ],
+  "speakPrompt": {
+    "en": "Describe this bowl in three sentences, then say what you would add.",
+    "zh": "用三句话描述这碗早餐，再说你会再加什么。",
+    "tips": ["top it with…", "add a bit of crunch", "go easy on the chocolate"]
+  },
+  "studyTip": {
+    "en": "Say the phrase while looking at the photo — link words to what you see.",
+    "zh": "看着照片说短语，把词和画面绑在一起记。"
+  }
+}
